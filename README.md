@@ -32,7 +32,7 @@
 或者克隆仓库自行编译：
 
 ```powershell
-git clone https://github.com/SonettoGu14/MiTV-Remote-Win.git
+git clone https://github.com/GakkiLov3/MiTV-Remote-Win.git
 cd MiTV-Remote-Win
 dotnet publish -c Release -r win-x64 --self-contained false
 ```
@@ -48,7 +48,7 @@ dotnet publish -c Release -r win-x64 --self-contained false
 
 ## 相关项目
 
-- [MiTV-Remote（macOS 版）](https://github.com/SonettoGu14/MiTV-Remote) — 本项目的原始版本，macOS 菜单栏运行
+- [MiTV-Remote（macOS 版）](https://github.com/GakkiLov3/MiTV-Remote) — 本项目的原始版本，macOS 菜单栏运行
 
 ## License
 
